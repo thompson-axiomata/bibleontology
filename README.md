@@ -1,8 +1,12 @@
-## Bible Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Bible Ontology · Independent study guide
 
 [Explore Bible Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#bible-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/bible/) · [Publisher resource](https://bibleontology.org/)
 
 1.7.0 · 2026-11-20 · Doug Egge. The five published vocabularies: structure, claim, meaning, relation and biblio. The data graph is not included. [Publisher download](https://raw.githubusercontent.com/bibleontology/bibleontology/b407b50a271d578a1b2ba2f7d5a7ca797af503b1/out/ns/structure.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Bible Ontology architecture: text, meaning, interpretation"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/bibleontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/bibleontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Bible Ontology, 32 of its best-connected classes"></a></p>
 
