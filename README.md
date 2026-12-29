@@ -60,6 +60,8 @@ verbless `e:saul bor:states e:david` would be shared by every sentence with
 Saul as subject and David as object, whoever said it. The claim names the
 models that lifted it from the clause (the reader and the run).
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## What is in it
 
 - **About 11,500 records and 21,400 claims** (2026-10-22; the site's About
