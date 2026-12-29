@@ -1,3 +1,35 @@
+## Bible Ontology · Independent study guide
+
+[Explore Bible Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#bible-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/bible/) · [Publisher resource](https://bibleontology.org/)
+
+1.7.0 · 2026-11-20 · Doug Egge. The five published vocabularies: structure, claim, meaning, relation and biblio. The data graph is not included. [Publisher download](https://raw.githubusercontent.com/bibleontology/bibleontology/b407b50a271d578a1b2ba2f7d5a7ca797af503b1/out/ns/structure.ttl)
+
+<p align="center"><a href="https://thompson-axiomata.github.io/bibleontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/bibleontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Bible Ontology, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/bibleontology/) · 103 classes, 379 properties |
+| **Persistent IRI** | <https://bibleontology.org/ns/structure> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/bible> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/bible/> |
+| **License** | [CC BY 4.0](https://github.com/bibleontology/bibleontology/blob/HEAD/LICENSING.md) |
+
+Attach each claim in the text to its speaker, so a character’s words are never stored as the narrator’s verdict.
+
+```mermaid
+flowchart LR
+    A["Eliphaz"] -->|"speaks"| B["Charge against Job"]
+    B -->|"recorded in"| C["Job 15"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This Thompson Axiomata fork follows [bibleontology/bibleontology](https://github.com/bibleontology/bibleontology) at [`b407b50a27`](https://github.com/bibleontology/bibleontology/commit/b407b50a271d578a1b2ba2f7d5a7ca797af503b1). The diagram, documentation and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/bibleontology/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=bibleontology">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=bibleontology">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=bibleontology">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=bibleontology">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=bibleontology">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=bibleontology">Book a call</a></p>
+
+---
+
 # Bible Ontology
 
 A knowledge graph of what the text of the Bible says: its people, places,
